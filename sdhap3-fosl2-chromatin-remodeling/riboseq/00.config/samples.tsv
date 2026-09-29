@@ -1,0 +1,6 @@
+sample	cell_line	raw_fastq
+A549_1	A549	data/riboseq/A549_1/fastq/A549_1.fastq.gz
+A549_2	A549	data/riboseq/A549_2/fastq/A549_2.fastq.gz
+Beas2b_1	BEAS-2B	data/riboseq/Beas2b_1/fastq/Beas2b_1.fastq.gz
+Beas2b_2	BEAS-2B	data/riboseq/Beas2b_2/Beas2b_2.fastq.gz
+Beas2b_3	BEAS-2B	data/riboseq/Beas2b_3/Beas2b_3.fastq.gz
