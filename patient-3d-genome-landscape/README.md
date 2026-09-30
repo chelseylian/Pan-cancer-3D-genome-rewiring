@@ -17,12 +17,3 @@ in this mask are excluded.
 `2.CN_neutral_analysis` contains the downstream length, intensity, DEG, GO, and
 functional-convergence analyses. These scripts must receive CN-neutral loop
 tables, not the unfiltered differential-loop tables.
-
-Build the allValidPairs coverage utility before running patient CNV inference:
-
-```bash
-make -C patient-3d-genome-landscape/4.loop/1.CNV_correction/bin
-```
-
-Input data are read from `data/`, while generated patient HiNT results are
-written below `results/patient-3d-genome-landscape/4.loop/HiNT_CNV/`.
