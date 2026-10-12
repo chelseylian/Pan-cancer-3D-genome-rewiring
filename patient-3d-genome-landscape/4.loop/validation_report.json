@@ -1,0 +1,82 @@
+{
+  "date": "2026-10-12",
+  "python_syntax": "passed",
+  "real_data_reproduction": "passed",
+  "verification_workspace": "independent temporary project; original results unchanged",
+  "full_downstream_stages": 8,
+  "generated_pdf_n": 8,
+  "generated_png_n": 8,
+  "table_checks": [
+    {
+      "table": "loop_QC_all.tsv",
+      "rows": 26616,
+      "matches_existing_result": true
+    },
+    {
+      "table": "anchor_region_classification_summary.tsv",
+      "rows": 6,
+      "matches_existing_result": true
+    },
+    {
+      "table": "direct_loop_biotype_summary.tsv",
+      "rows": 6,
+      "matches_existing_result": true
+    },
+    {
+      "table": "cell_cycle_protein_coding_non_protein_coding_correlations.tsv",
+      "rows": 12465,
+      "matches_existing_result": true
+    },
+    {
+      "table": "cell_cycle_mixed_biotypes_grouped_heatmap_values.tsv",
+      "rows": 10205,
+      "matches_existing_result": true
+    },
+    {
+      "table": "cell_cycle_mixed_biotypes_grouped_row_order.tsv",
+      "rows": 10205,
+      "matches_existing_result": true
+    },
+    {
+      "table": "UpSet_intersection_counts.tsv",
+      "rows": 7,
+      "matches_existing_result": true
+    },
+    {
+      "table": "Diff_loop_Jaccard_matrix.tsv",
+      "rows": 3,
+      "matches_existing_result": true
+    },
+    {
+      "table": "loop_length_HiNT_CN_neutral_tests.tsv",
+      "rows": 3,
+      "matches_existing_result": true
+    },
+    {
+      "table": "loop_length_HiNT_CN_neutral_statistics.tsv",
+      "rows": 6,
+      "matches_existing_result": true
+    },
+    {
+      "table": "loop_intensity_HiNT_CN_neutral_tests.tsv",
+      "rows": 3,
+      "matches_existing_result": true
+    },
+    {
+      "table": "loop_intensity_HiNT_CN_neutral_statistics.tsv",
+      "rows": 6,
+      "matches_existing_result": true
+    }
+  ],
+  "figures": [
+    "07_anchor_CDS_regions/anchor_region_CDS_coding_noncoding_100pct_stacked_bar.pdf",
+    "05_loop_intensity/loop_intensity_lineplot_with_errorbar_HiNT_CN_neutral.pdf",
+    "04_loop_length/loop_length_lineplot_with_errorbar_HiNT_CN_neutral.pdf",
+    "08_direct_loop_biotypes/direct_loop_biotype_100pct_stacked_bar.pdf",
+    "08_direct_loop_biotypes/cell_cycle_mixed_biotypes_grouped_heatmap.pdf",
+    "09_loop_similarity_hg19_10kb/Diff_loop_position_overlap_UpSet_10kb.pdf",
+    "09_loop_similarity_hg19_10kb/Diff_loop_Jaccard_triangle_heatmap.pdf",
+    "06_LAML_hg38_to_hg19_liftover/LAML_liftover_valid_loop_retention.pdf"
+  ],
+  "upstream_limit": "HiCCUPS, HiCDCPlus and allValidPairs-to-HiNT inference were not rerun; existing CNV-filtered tables and masks were reused."
+}

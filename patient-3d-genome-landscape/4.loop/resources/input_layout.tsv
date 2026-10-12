@@ -1,0 +1,27 @@
+path	used_by	note
+data/pan_cancer_hic_analysis/3_type_patient/0.analysis/3.loop/3.loop_annotation_gene/BRCA_diff_23chr_merged.consensus_ge3.sig.bedpe	CNV 04	BRCA; prepared consensus Diff loops; #chr1 header
+data/pan_cancer_hic_analysis/3_type_patient/0.analysis/3.loop/BRCA_control_merged_loops.bedpe	analysis 01,02	BRCA; original merged loops, before CNV filtering
+data/pan_cancer_hic_analysis/3_type_patient/0.analysis/3.loop/BRCA_cancer_merged_loops.bedpe	analysis 01,02	BRCA; original merged loops, before CNV filtering
+data/pan_cancer_hic_analysis/3_type_patient/0.analysis/3.loop/3.loop_annotation_gene/LAML_diff_23chr_merged.consensus_ge3.sig.bedpe	CNV 04	LAML; prepared consensus Diff loops; #chr1 header
+data/pan_cancer_hic_analysis/3_type_patient/0.analysis/3.loop/LAML_control_20000.loops.bedpe	analysis 01,02	LAML; original merged loops, before CNV filtering
+data/pan_cancer_hic_analysis/3_type_patient/0.analysis/3.loop/LAML_cancer_20000.loops.bedpe	analysis 01,02	LAML; original merged loops, before CNV filtering
+data/pan_cancer_hic_analysis/3_type_patient/0.analysis/3.loop/3.loop_annotation_gene/NSCLC_diff_23chr_merged.consensus_ge3.sig.filtered.bedpe	CNV 04	NSCLC; prepared consensus Diff loops; #chr1 header
+data/pan_cancer_hic_analysis/3_type_patient/0.analysis/3.loop/NSCLC_control_merged_loops.bedpe	analysis 01,02	NSCLC; original merged loops, before CNV filtering
+data/pan_cancer_hic_analysis/3_type_patient/0.analysis/3.loop/NSCLC_cancer_merged_loops.bedpe	analysis 01,02	NSCLC; original merged loops, before CNV filtering
+reference/gtf_new.bed	build-specific annotation / HiNT	hg19 gene-feature table, including gene_id/gene_name/strand
+reference/gencode.v19.annotation.gtf	build-specific annotation / HiNT	hg19 full GTF with biotypes and CDS
+reference/Homo_sapiens.GRCh38.104.gtf	build-specific annotation / HiNT	hg38 full GTF with biotypes and CDS
+reference/hg38ToHg19.over.chain.gz	build-specific annotation / HiNT	UCSC hg38 to hg19 chain
+reference/hg19.fa	build-specific annotation / HiNT	HiNT hg19 FASTA
+reference/hg19/wgEncodeCrgMapabilityAlign50mer.bw	build-specific annotation / HiNT	HiNT hg19 mappability
+reference/hg38/hg38.fa	build-specific annotation / HiNT	HiNT hg38 FASTA
+reference/hg38/k50.Umap.MultiTrackMappability.bw	build-specific annotation / HiNT	HiNT hg38 mappability
+data/tcga_gtex/brca/limma_result/t_and_n_limma.csv	analysis 07	BRCA; tumor sample metadata / log2 expression
+data/tcga_gtex/brca/limma_result/brca_tumor_normal_log2_matrix.csv	analysis 07	BRCA; tumor sample metadata / log2 expression
+data/tcga_gtex/laml/limma_result/t_and_n_limma.csv	analysis 07	LAML; tumor sample metadata / log2 expression
+data/tcga_gtex/laml/limma_result/laml_tumor_normal_log2_matrix.csv	analysis 07	LAML; tumor sample metadata / log2 expression
+data/tcga_gtex/luad/limma_result/t_and_n_limma.csv	analysis 07	NSCLC; tumor sample metadata / log2 expression
+data/tcga_gtex/luad/limma_result/luad_tumor_normal_log2_matrix.csv	analysis 07	NSCLC; tumor sample metadata / log2 expression
+software/liftOver	workflow	UCSC executable; preserve execute permission
+software/juicer_tools.2.20.00.jar	workflow	Juicer Tools; shared by loop calling and HiCDCPlus
+4.loop/resources/Cell_cycle_reference_genes.txt	workflow	Bundled fixed reference: 1823 symbols
