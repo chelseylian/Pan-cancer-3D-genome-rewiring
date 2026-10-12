@@ -46,12 +46,4 @@ absolute segment cutoff of 0.3 are applied to each cell line. Existing
 not repeated. Jaccard, pathway, loop-length, and loop-intensity analyses then
 use only those filtered loop sets.
 
-## NSCLC multi-omics integration
 
-The original NSCLC control and cancer merged-loop sets are filtered
-independently with the shared 100-kb NSCLC cancer-level HiNT mask. These two
-files are the common inputs for ATAC and H3K27ac anchor-signal analyses. Cancer
-loops are annotated using TSS windows of 1 kb (targeted) and 100 kb
-(associated), and the targeted table is used for peak-signal/expression
-correlations. Circos candidates are filtered when either the gene or regulatory
-peak endpoint overlaps the same HiNT mask before Hi-C contacts are extracted.
