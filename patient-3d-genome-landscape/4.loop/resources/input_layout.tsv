@@ -1,0 +1,11 @@
+path	used_by	note
+${LOOP_RESULT_ROOT}/03_CN_neutral_loops/{NSCLC,BRCA,LAML}/res_100kb/CN_neutral_differential_loops.bedpe	01-04,06-08	CNV-neutral cancer-level Diff loops; 100-kb CNV filtering scale
+${LOOP_RESULT_ROOT}/03_CN_neutral_loops/{NSCLC,BRCA,LAML}/res_100kb/cancer_level_HiNT_CNV_mask.bed	00_cnv_filtering	Cancer-level HiNT mask
+${LOOP_REFERENCE_ROOT}/hg38ToHg19.over.chain.gz	01	UCSC hg38 to hg19 chain
+${LOOP_REFERENCE_ROOT}/gencode.v19.annotation.gtf	02-03	Hg19 GENCODE v19
+${LOOP_REFERENCE_ROOT}/Homo_sapiens.GRCh38.104.gtf	01,02	Hg38 GRCh38.104
+${LOOP_REFERENCE_ROOT}/gtf_new.bed	02,04	Build-specific gene-level TSS table
+${LOOP_GO_ROOT}/inputs/{BRCA,LAML,LUAD}.txt	05	Complete DEG symbol lists used by GO enrichment
+${LOOP_GO_ROOT}/GO_bubble_plot_data.tsv	06,08	Verified GO enrichment/display table
+${LOOP_RNA_ROOT}/{brca,laml,luad}/limma_result/*	04,08	TCGA tumor metadata and log2 expression matrices
+resources/Cell_cycle_reference_genes.txt	04	Fixed 1,823-gene cell-cycle reference
